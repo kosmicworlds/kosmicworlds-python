@@ -4,12 +4,12 @@ build-backend = "hatchling.build"
 
 [project]
 name = "kosmicworlds"
-version = "0.0.1"
+version = "0.0.2"
 description = "Official Python SDK for the Kosmic Worlds API (coming soon)"
 readme = "README.md"
 requires-python = ">=3.9"
 license = "MIT"
-authors = [{ name = "Kosmic Worlds", email = "you@kosmicworlds.com" }]
+authors = [{ name = "Kosmic Worlds", email = "shaan@kosmicworlds.com" }]
 
 [project.urls]
 Homepage = "https://kosmicworlds.com"
